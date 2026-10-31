@@ -31,12 +31,3 @@
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
-
-  
----
-
-
-### 🤝 Let's Connect
-
-* 💼 **LinkedIn:** [linkedin.com/in/jatinbalajisailada/](https://www.linkedin.com/in/jatinbalajisailada/)
-* 📬 **Email:** [jatinbalaji99@gmail.com](mailto:jatinbalaji99@gmail.com)
