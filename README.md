@@ -1,5 +1,3 @@
-### 💻 Tech Stack
-
 #### 🧠 ML, Deep Learning & Edge AI
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-Edge%20Inference-005CED?style=for-the-badge&logo=onnx&logoColor=white)
@@ -33,7 +31,4 @@
 ![DSA](https://img.shields.io/badge/DSA-C%2B%2B%20%7C%20Python-00599C?style=for-the-badge)
 ![DBMS](https://img.shields.io/badge/DBMS-Database%20Systems-336791?style=for-the-badge)
 
----
 
-### 🏆 Certifications & Highlights
-- **Pandas Software Library** — Kaggle Certified
